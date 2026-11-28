@@ -11,12 +11,7 @@ solutions/
 └── typescript/
 ```
 
-Each language directory contains folders for individual exercises. Some exercises also have numbered attempt directories, for example:
 
-```text
-solutions/go/bob/1/
-solutions/go/bob/2/
-```
 
 These directories preserve multiple approaches or iterations of a solution.
 
